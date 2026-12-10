@@ -73,8 +73,6 @@ grill-with-docs → to-spec → to-tickets → implement → code-review
 
 当前项目级配置在 `docs/agents/`。如果启用文档语言规则，新写或新修改的项目技术文档以中文为主；technical terms、domain 定义、code identifiers、file paths、commands 和配置值保留 English。历史文档不翻译、不重写。
 
-## 历史版本
+## 项目版本
 
-- `1.0.0`：旧版 ys-powers。
-- `matt-powers-baseline`：Matt workflow 切换基线。
-- `2.0.0`：Matt-first workflow 的正式 release，待当前实现和文档验证完成后创建。
+`1.0.0` 是 `personal-workflow` 的第一个版本。`matt-powers-baseline` 是旧项目 `ys-powers` 切换到 Matt 工作流时的基线。

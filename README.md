@@ -2,9 +2,9 @@
 
 `personal-workflow` 为 coding agent 提供一套以 Matt Pocock skills 为基础、由用户掌控的本地 workflow。
 
-## 2.0.0：以 Matt 为核心的 workflow
+## 1.0.0 首版
 
-`2.0.0` 的工作流以 Matt Pocock skills 为基础，并按来源组织 Matt、pstack 与本地 skills。
+这是 `personal-workflow` 的第一个版本。工作流以 Matt Pocock skills 为基础，并按来源组织 Matt、pstack 与本地 skills。
 
 ### Skill 分层
 

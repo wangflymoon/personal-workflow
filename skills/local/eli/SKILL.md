@@ -1,0 +1,20 @@
+---
+name: eli
+description: Explain code, architecture, or documentation through diagrams for engineers new to the project.
+argument-hint: "[topic]"
+disable-model-invocation: true
+---
+
+# eli
+
+用一个自包含 HTML，向懂技术但对当前项目毫无上下文的工程师解释这个主题。以多张大图为主，配简短文字。复杂的地方拆开画，不为简化图而省掉必要细节。不用比喻。
+
+- 代码：讲清真实的执行逻辑，包括影响结果的分支和状态变化。中文伪代码按需使用。
+- 架构：讲清系统解决什么问题、各部分负责什么、如何协作。
+- 文档：讲清核心概念、决策及其约束。
+
+主题横跨多类时，自然合讲，不必分章。
+
+将 HTML 写入 `${TMPDIR:-/tmp}/.eli/`，回复实际文件路径。
+
+Topic: $ARGUMENTS

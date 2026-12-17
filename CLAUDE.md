@@ -2,6 +2,12 @@
 
 `personal-workflow` 是一套以 Matt Pocock skills 为基础的本地 coding workflow。
 
+## 日常编码规则
+
+编写和修改代码时应用下列规则，包括直接修改代码和通过 implement skill 实现变更。
+
+@rules/code.md
+
 ## 目录
 
 - `skills/` — 按来源组织的 active skills

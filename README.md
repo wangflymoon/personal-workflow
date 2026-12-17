@@ -149,3 +149,9 @@ make global-install
 setup 流程可以选择启用文档语言规则：新写或修改的技术文档以中文为主，同时保留 English technical terms、domain names、code identifiers、file paths、commands 和 configuration values。已有文档不会被重写。
 
 完成 setup 后，根据上面的 workflow 图，按照当前已有的产物或遇到的问题选择 skill。图示是选择菜单，不是自动调用链。
+
+### 日常编码规则
+
+在本仓库开发时，项目指令会加载 [`rules/code.md`](rules/code.md)。直接修改代码和使用 `implement` 都适用。
+
+在其他项目中复用时，先把规则文件放在目标项目中。Claude Code 和 OMP 可在项目指令中用 `@rules/code.md` 导入，路径相对于指令文件。Codex 可在 `AGENTS.md` 中要求 agent 在改代码前读取该文件。
